@@ -1,0 +1,3 @@
+{
+ "name":"Vault SMC Analyzer","short_name":"SMC Analyzer","start_url":"./","display":"standalone","background_color":"#080b10","theme_color":"#080b10","description":"OBS + OTE confluence analyzer for market data."
+}
